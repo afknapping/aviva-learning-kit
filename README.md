@@ -5,7 +5,9 @@
 - Honest, kind feedback
 - Quiz on request
 
-Drop link to this repo into any chat. 
+Drop link to this repo into any chat and use included skill.
+
+
 
 ---
 - Method: [AVIVA (Wikipedia, German)](https://de.wikipedia.org/wiki/AVIVA_(didaktisches_Muster))
